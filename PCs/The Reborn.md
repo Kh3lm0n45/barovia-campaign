@@ -1,7 +1,8 @@
 ---
-tags: [pc]
+tags:
+  - pc
 type: pc
-player:
+player: Dave
 class: Grave Domain Cleric
 race: Reborn
 ---

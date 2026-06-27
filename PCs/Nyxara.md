@@ -1,7 +1,8 @@
 ---
-tags: [pc]
+tags:
+  - pc
 type: pc
-player:
+player: Lucy
 class: Hexborn Sorcerer
 name: Nyxara
 ---

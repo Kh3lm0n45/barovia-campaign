@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/PC Template.md",
+                "file": "PCs/Nyxara.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PC Template"
+              "title": "Nyxara"
             }
           }
         ]
@@ -164,13 +164,23 @@
               "icon": "lucide-list",
               "title": "Outline of PC Template"
             }
+          },
+          {
+            "id": "97c78f76fc22f3f0",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -180,22 +190,27 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "5cb509253bf743c6",
   "lastOpenFiles": [
+    "PCs/PC Template 1.md",
+    "PCs/The Reborn.md",
+    "PCs/The Rogue (Dhampir).md",
+    "Templates/PC Template.md",
+    "PCs/Nyxara.md",
+    "Sessions/Session 1.md",
     "Templates/NPC Template.md",
     "Sessions/Session 5.md",
     "Sessions/Session 3.md",
     "Sessions/Session 2.md",
-    "Sessions/Session 1.md",
-    "PCs/The Rogue (Dhampir).md",
-    "PCs/The Reborn.md",
-    "PCs/Nyxara.md",
     "NPCs/Madam Eva.md",
     "NPCs/Davian.md",
-    "Templates/PC Template.md",
     "Templates/Session Template.md",
     "Sessions/Session 4.md",
     "Templates",
@@ -219,7 +234,6 @@
     "Barovia-Vault/PCs/The Rogue (Dhampir).md",
     "Barovia-Vault/PCs/Nyxara.md",
     "Barovia-Vault/PCs/The Reborn.md",
-    "Barovia-Vault/NPCs/Madam Eva.md",
-    "Barovia-Vault/NPCs/Davian.md"
+    "Barovia-Vault/NPCs/Madam Eva.md"
   ]
 }
